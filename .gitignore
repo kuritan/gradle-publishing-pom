@@ -1,0 +1,86 @@
+# Specifies files to intentionally ignore when using Git
+# http://git-scm.com/docs/gitignore
+
+### プロジェクト固有ファイル ###
+src/main/resources/application-*.yml
+src/docs/openapi/gen/
+
+config/checkstyle.xml
+config/eclipse-java-importorder.importorder
+config/eclipse-java-style.xml
+config/eclipse-groovy-style.xml
+config/eclipse-json-style.prefs
+config/eclipse-xml-style.prefs
+config/greclipse.properties
+config/codenarc.groovy
+
+logs
+cov.xml
+
+### 自動生成テストヘルパー ###
+src/test/assertions
+
+### バージョンファイル ###
+src/main/resources/www/version.json
+src/main/resources/banner.txt
+
+### メッセージファイル ###
+src/main/java/**/MessageConst.java
+src/main/resources/messages*.properties
+src/test/resources/ValidationMessages*.properties
+
+libs/*.jar
+libs/*.pom
+
+## 以下プロジェクト共有テンプレート##
+
+### Build Tool ###
+.gradle
+build
+node_modules
+
+### IDE/Editor ###
+.checkstyle
+.classpath
+.project
+.settings/
+bin/
+classes/
+.idea/
+*.iml
+*.ipr
+*.iws
+out
+/thunder-tests
+
+### 検証用ファイル ###
+# patch.diffはsource treeのデフォルトパッチファイル名
+# スクリプト言語系はrootディレクトリで検証する事があるので追跡対象外にする
+/patch.diff
+/test.groovy
+/test.ruby
+/test.rb
+/test.py
+/test.js
+/test.ts
+
+### SQLクライアント ###
+# VSCode SQL Toolsを使用すると自動で作られるファイル
+/*.session.sql
+
+### バックアップ系ファイル###
+*.bk
+*.bak
+*.old
+
+### OSファイル ###
+.DS_Store
+Thumbs.db
+*.swp
+*.dump
+
+### redpenダウンロードディレクトリ ###
+.redpen
+
+### direnv ###
+/.envrc
